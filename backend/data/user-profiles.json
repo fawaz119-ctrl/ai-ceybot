@@ -1,0 +1,19 @@
+{
+  "sess_1777395625558_9hy6b3y": {
+    "sessionId": "sess_1777395625558_9hy6b3y",
+    "name": "Fawaz",
+    "firstSeen": "2026-05-23T03:41:15.284Z",
+    "lastSeen": "2026-05-23T04:34:00.540Z",
+    "interactionCount": 54,
+    "interests": [
+      "balance_inquiry",
+      "transaction_history",
+      "transfer_money",
+      "card_support",
+      "loan_info",
+      "password_reset",
+      "banking_services",
+      "account_opening"
+    ]
+  }
+}
